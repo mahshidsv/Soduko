@@ -1,0 +1,2 @@
+# Soduko
+A simple game
